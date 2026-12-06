@@ -1,0 +1,13 @@
+{
+  "name": "rpg-maker-mz-sprite-sheet-spec",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT AND CC-BY-4.0",
+  "engines": { "node": ">=20" },
+  "bin": { "validate-sheet": "bin/validate-sheet.mjs" },
+  "scripts": {
+    "generate": "node bin/generate-templates.mjs",
+    "test": "node --test test/templates.test.mjs"
+  },
+  "files": ["bin", "src", "templates", "test", "README.md", "LICENSE-CODE", "LICENSE-ASSETS"]
+}
