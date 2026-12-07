@@ -2,7 +2,7 @@
 
 Exact pixel dimensions, `$` / `!` filename prefix rules, direction row orders, 18-motion side-view (SV) battler grids, downloadable transparent PNG guide templates, and a **zero-dependency CLI validator** for **RPG Maker MZ**, **RPG Maker MV**, and **RPG Maker VX Ace**.
 
-Maintained by **[SpriteAI.io](https://spriteai.io/rpg-maker-sprite-generator)** (independent from `sprite-ai.art` and `spriteai.art`).
+Maintained by **[SpriteAI.io](https://spriteai.io/rpg-maker-sprite-generator)**.
 
 ---
 
